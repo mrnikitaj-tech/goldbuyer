@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "goldbuyer",
+  "version": "1.0.0",
+  "name": "Gold Buyer",
+  "description": "Автоматически покупает золото у жителя.",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.goldbuyer.GoldBuyer"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

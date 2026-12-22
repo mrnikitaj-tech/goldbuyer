@@ -1,0 +1,8 @@
+1. Установи JDK 21 (например, Temurin 21 с adoptium.net).
+2. Распакуй архив и открой терминал в папке goldbuyer.
+3. Windows: gradlew.bat build      Linux/macOS: ./gradlew build
+   Первая сборка качает Minecraft и идёт несколько минут.
+4. Готовый мод: build/libs/goldbuyer-1.0.0.jar
+5. Положи в папку mods этот файл и Fabric API для 1.21.11.
+
+Порог и задержка меняются в GoldBuyer.java: MIN_GOLD и DELAY.
